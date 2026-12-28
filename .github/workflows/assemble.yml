@@ -1,0 +1,23 @@
+name: Assemble YOHANDLE ZIP files once
+on:
+  push:
+    branches: [main]
+    paths: ['.assembly/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: github.event.before == 'faf44907a78a7926cd2c46c06254ee3d25994b4d'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and commit collection archives
+        run: |
+          set -eu
+          cat .assembly/YOHANDLE-Refrined-Furniture-Handles-3ds-Max.zip.* > assets/YOHANDLE-Refrined-Furniture-Handles-3ds-Max.zip
+          test "$(git hash-object assets/YOHANDLE-Refrined-Furniture-Handles-3ds-Max.zip)" = "00e154efdfe78d8f5151863c51dc14e23df0f0a5"
+          git add assets/YOHANDLE-Refrined-Furniture-Handles-3ds-Max.zip
+          git rm -r .assembly
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Assemble verified YOHANDLE ZIP archives"
+          git push origin HEAD:main
