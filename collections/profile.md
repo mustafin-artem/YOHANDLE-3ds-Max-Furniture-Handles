@@ -1,5 +1,9 @@
 # YOHANDLE Profile — Furniture Handles for 3ds Max
 
+![YOHANDLE Profile · превью коллекции](../docs/previews/Profile.jpg)
+
+[BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Profile-Blender-STL.zip) · Только визуализация / Verify scale · [Подробнее](https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/tree/main/formats)
+
 MAX · OBJ · [Скачать ZIP / Download](https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Profile-Furniture-Handles-3ds-Max.zip)
 
 Распакуйте ZIP и откройте **00-YOHANDLE.html** для перехода к фотографиям и ценам. / Open **00-YOHANDLE.html** in your browser for the catalog link.

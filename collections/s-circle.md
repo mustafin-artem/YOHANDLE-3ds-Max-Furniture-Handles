@@ -1,5 +1,9 @@
 # YOHANDLE S-Circle — Furniture Handles for 3ds Max
 
+![YOHANDLE S-Circle · превью коллекции](../docs/previews/S-Circle.jpg)
+
+[BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-S-Circle-Blender-STL.zip) · [STEP ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-S-Circle-STEP.zip) · Только визуализация / Verify scale · [Подробнее](https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/tree/main/formats)
+
 MAX · OBJ · [Скачать ZIP / Download](https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-S-Circle-Furniture-Handles-3ds-Max.zip)
 
 Распакуйте ZIP и откройте **00-YOHANDLE.html** для перехода к фотографиям и ценам. / Open **00-YOHANDLE.html** in your browser for the catalog link.

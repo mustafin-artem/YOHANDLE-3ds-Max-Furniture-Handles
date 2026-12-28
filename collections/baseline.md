@@ -1,5 +1,9 @@
 # YOHANDLE Baseline — Furniture Handles for 3ds Max
 
+![YOHANDLE Baseline · превью коллекции](../docs/previews/Baseline.jpg)
+
+[BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Baseline-Blender-STL.zip) · [STEP ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Baseline-STEP.zip) · Только визуализация / Verify scale · [Подробнее](https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/tree/main/formats)
+
 MAX · OBJ · [Скачать ZIP / Download](https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Baseline-Furniture-Handles-3ds-Max.zip)
 
 Распакуйте ZIP и откройте **00-YOHANDLE.html** для перехода к фотографиям и ценам. / Open **00-YOHANDLE.html** in your browser for the catalog link.

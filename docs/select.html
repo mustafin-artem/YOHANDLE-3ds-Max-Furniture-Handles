@@ -1,0 +1,26 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Подбор мебельных ручек по артикулу и межцентровому расстоянию | YOHANDLE</title>
+<style>body{margin:4vw auto;padding:0 4vw;font:16px/1.55 system-ui;color:#202623;max-width:1140px;background:#faf9f6}a{color:#165644}h1{font-size:clamp(28px,4vw,50px);line-height:1.1}input,select,button{padding:12px;border:1px solid #abab9d;border-radius:6px;background:white;font:inherit;max-width:100%;box-sizing:border-box}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}article{padding:18px;border:1px solid #ddd9d1;background:white;border-radius:12px}img{width:100%;display:block}label{display:inline-grid;margin:0 8px 8px 0}small{display:block;color:#62655d}article a{margin-right:12px;display:inline-block}h2{font-size:21px}</style>
+<header><a href="index.html">YOHANDLE / 3D Library</a> · <a href="handles.v1.json">JSON</a> · <a href="https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/tree/main/integration">Для разработчиков</a></header>
+<h1>Мебельные ручки для проекта</h1>
+<p>Превью и архивы относятся ко всей коллекции. Размеры указаны для артикула в мм. Перед присадкой сверь чертёж с изделием.</p>
+<form><label>Коллекция<select id="col"><option value="">Все коллекции</option></select></label><label>Межцентровое, мм<select id="mm"><option value="">Все размеры</option></select></label><label>Артикул, цвет или форма<input type="search" id="q" placeholder="Например, Line128Ni"></label><button type="reset">Сбросить</button></form>
+<p id="status" aria-live="polite">Загрузка…</p><main></main>
+<script>
+const el=id=>document.getElementById(id),form=document.querySelector('form'),main=document.querySelector('main')
+function add(parent,tag,str){const e=document.createElement(tag);e.textContent=str;parent.append(e);return e}
+fetch('handles.v1.json').then(r=>r.json()).then(({products,collections})=>{
+for(const n of [...new Set(products.map(p=>p.collection))].sort())el('col').add(new Option(n,n))
+for(const d of [...new Set(products.map(p=>p.centers_mm).filter(Boolean))].sort((a,b)=>a-b))el('mm').add(new Option(d,d))
+function draw(){
+const rows=products.filter(p=>(!el('col').value||p.collection===el('col').value)&&(!el('mm').value||p.centers_mm===Number(el('mm').value))&&[p.title,p.sku,p.color,p.kind].join(' ').toLowerCase().includes(el('q').value.trim().toLowerCase()))
+el('status').textContent='Найдено '+rows.length+' из '+products.length;main.replaceChildren()
+for(const p of rows){const c=collections[p.collection],a=add(main,'article','')
+if(c.preview){const img=add(a,'img','');img.alt='Коллекция '+p.collection;img.loading='lazy';img.src=c.preview.replace(/^.*previews\//,'previews/')}
+add(a,'small','КОЛЛЕКЦИЯ / '+p.collection);add(a,'h2',p.sku);add(a,'div',p.title)
+add(a,'p','Межцентровое: '+(p.centers_mm??'—')+' · Д × Ш × В: '+[p.length_mm,p.width_mm,p.height_mm].map(x=>x??'—').join(' × '))
+add(a,'small','Скачать коллекцию');for(const [k,v] of Object.entries(c.downloads))add(a,'a',k.toUpperCase()).href=v.url
+}}
+form.oninput=draw;form.onsubmit=e=>e.preventDefault();form.onreset=()=>setTimeout(draw,0);draw()
+}).catch(()=>el('status').textContent='Не удалось загрузить каталог. Открой JSON по ссылке выше.')
+</script></html>

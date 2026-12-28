@@ -1,0 +1,27 @@
+# YOHANDLE · Blender, STL for SketchUp, STEP
+
+Модели для визуализации из исходных OBJ. Условное покрытие. Масштаб требует сверки с изделием. В Blender 4.3.2 откройте BLEND и нажмите Home для обзора всех объектов. В SketchUp импортируйте STL в миллиметрах. В STEP сохранены треугольные грани, без параметров и истории построения. Для присадки и производства эти файлы не предназначены. [Лицензия](../LICENSE.md).
+
+Converted collection scenes with neutral materials. Verify scale. STEP files are faceted surface references for visualization only.
+
+| Preview | Collection | ZIP |
+|---|---|---|
+| <img width="220" src="../docs/previews/Barrel.jpg" alt="Barrel"> | Barrel | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Barrel-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Baseline.jpg" alt="Baseline"> | Baseline | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Baseline-Blender-STL.zip) · [STEP ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Baseline-STEP.zip) |
+| <img width="220" src="../docs/previews/Classic.jpg" alt="Classic"> | Classic | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Classic-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Comfort.jpg" alt="Comfort"> | Comfort | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Comfort-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Glass-and-Gold.jpg" alt="Glass-and-Gold"> | Glass&Gold | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Glass-and-Gold-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Gold-Bar.jpg" alt="Gold-Bar"> | Gold Bar | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Gold-Bar-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Line.jpg" alt="Line"> | Line | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Line-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Moon.jpg" alt="Moon"> | Moon | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Moon-Blender-STL.zip) · [STEP ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Moon-STEP.zip) |
+| <img width="220" src="../docs/previews/Optimal.jpg" alt="Optimal"> | Optimal | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Optimal-Blender-STL.zip) · [STEP ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Optimal-STEP.zip) |
+| <img width="220" src="../docs/previews/Profile.jpg" alt="Profile"> | Profile | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Profile-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Reed.jpg" alt="Reed"> | Reed | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Reed-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Refrined.jpg" alt="Refrined"> | Refrined | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Refrined-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Rounded.jpg" alt="Rounded"> | Rounded | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Rounded-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/S-Circle.jpg" alt="S-Circle"> | S-Circle | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-S-Circle-Blender-STL.zip) · [STEP ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-S-Circle-STEP.zip) |
+| <img width="220" src="../docs/previews/Side.jpg" alt="Side"> | Side | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Side-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/SOHO.jpg" alt="SOHO"> | SOHO | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-SOHO-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Stripes.jpg" alt="Stripes"> | Stripes | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Stripes-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Stripes-Steel.jpg" alt="Stripes-Steel"> | Stripes Steel | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Stripes-Steel-Blender-STL.zip) |
+| <img width="220" src="../docs/previews/Whip.jpg" alt="Whip"> | Whip | [BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Whip-Blender-STL.zip) |

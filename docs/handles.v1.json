@@ -1,0 +1,3155 @@
+{
+  "version": 1,
+  "as_of": "2026-12-28",
+  "brand": "YOHANDLE",
+  "license": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/blob/main/LICENSE.md",
+  "scope": "Collection downloads only. No SKU-to-mesh mapping. Verify dimensions before use.",
+  "automatic_drilling": false,
+  "collections": {
+    "Barrel": {
+      "name": "Barrel",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Barrel-Furniture-Handles-3ds-Max.zip",
+          "sha256": "4988eb3bbfe70a622158f21afc4042b1b8723ff1111d3770bf73db0db4fae072"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Barrel-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "e9d7d7de49de4931a0d1a6295e50a120d2a3318bf2faccfaee8be4d3154c9a59"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Barrel-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "1f201b0d902cc7740b8877dd84d4bfe3359829374a668a78008413e838176a8e"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Barrel-Blender-STL.zip",
+          "sha256": "52aceef1edb8ccd39450d1d572e4250d71f077459e36af88cad3e6746276e24a"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Barrel.jpg"
+    },
+    "Baseline": {
+      "name": "Baseline",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Baseline-Furniture-Handles-3ds-Max.zip",
+          "sha256": "3194a39a0b0b13e7e96eb7cd0ce4519166299bd2bc0d33c7f8810dd5e18785ec"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Baseline-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "1834e036c9368c44e6a06df8c312ef2ad64af5c5a3a9f4749378fa420a671790"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Baseline-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "bbe6b8e8b1bf28d1e2b3d950296ae279b803142ae05c1b785e21cd6036ca82e7"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Baseline-Blender-STL.zip",
+          "sha256": "5595a644c1276c82a8a33bfd3c45c159e62a0454ebdb56c2ef7db69ad453ba44"
+        },
+        "step": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Baseline-STEP.zip",
+          "sha256": "f29f46e57a37a0a96f32cd746086f2c1bc807a430021100c80e6e0785b48e8ed"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Baseline.jpg"
+    },
+    "Boule": {
+      "name": "Boule",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Boule-Furniture-Handles-3ds-Max.zip",
+          "sha256": "40025f32f7f5496a7fdd3a7fda451bcbee007a118308a0c4e4cbb6fa1834d7f6"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Boule-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "d8b8970c8ee79f8bc6277bdd8a65936c6e9a026fedf93549fda2bc67906eb867"
+        }
+      }
+    },
+    "Classic": {
+      "name": "Classic",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Classic-Furniture-Handles-3ds-Max.zip",
+          "sha256": "666aa9f0e9e1a27557e4ba9c6dda7828e2d0abcc8070a176939a288d65ca92aa"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Classic-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "a90cd7c7fa93dfa4522913d993c1feda5662f57d840fbeb67c54f464360964dc"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Classic-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "41607fc39716e84e9bc22413cb86846b3cee4470f9393d55840d1e41f043e2b7"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Classic-Blender-STL.zip",
+          "sha256": "c0d5700f90dea2133b2f663fde66d45e023ef4917f0c085c569613b068d2153c"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Classic.jpg"
+    },
+    "Comfort": {
+      "name": "Comfort",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Comfort-Furniture-Handles-3ds-Max.zip",
+          "sha256": "5578c2ea38116120e06bb2b3f321f2d7815e90af23a336c11acef163dd9ccaba"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Comfort-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "ae658f3747982e51f6cd03c213d6ad808026f75815c9ef9292a0b5451a8ba839"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Comfort-Blender-STL.zip",
+          "sha256": "20d7f1e89d284ba5778b8088f3ef9d47facda46d0f23603db048cc54f7581a0a"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Comfort.jpg"
+    },
+    "Glass&Gold": {
+      "name": "Glass&Gold",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Glass-and-Gold-Furniture-Handles-3ds-Max.zip",
+          "sha256": "93b13bd65e136c7a6fd3f621e1a2c45a6372b1d17155eaa3c882b281b027086f"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Glass-and-Gold-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "93d3bca29d1b2094b89edd8af6b3e94a65e973447d6ba3a0df3e486c71247ede"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Glass-and-Gold-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "db3afedf4a13b5e8ea01cfaacabb7fddc8b364ff5a2653dcc66b4040d8e799d0"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Glass-and-Gold-Blender-STL.zip",
+          "sha256": "5391144f2d6a8c01540501865e7160579fbbc26bfc3a5c896cc016bdb5513080"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Glass-and-Gold.jpg"
+    },
+    "Gold Bar": {
+      "name": "Gold Bar",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Gold-Bar-Furniture-Handles-3ds-Max.zip",
+          "sha256": "7374d904764bb0046abc047fe00341c935d96baaf7c883460c5806323ade3040"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Gold-Bar-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "144662019d3d9ea4f3b63cec4c3ba7c5cf9fc8ac2f5143d417bc7495f26eb66c"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Gold-Bar-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "6f853c1d8e52c5b4d0d01e966660b21fc5495bb320e55d0219c25e84e411f7f2"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Gold-Bar-Blender-STL.zip",
+          "sha256": "9c4c3e9b0b11b894ef59f1505b6b1b659d9c0f1f705267bd37480101577d7444"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Gold-Bar.jpg"
+    },
+    "Line": {
+      "name": "Line",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Line-Furniture-Handles-3ds-Max.zip",
+          "sha256": "cdbbcfd45c925b44a842c0969bed42b14f67139bdad27579c39a156d4aeb04b4"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Line-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "1d1e80837aaf2265f8ce7dffa87d16da13d8a35a8762fb351cdf95a560be4df4"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Line-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "7367455c4e4d3527b4a47bde58913ed2bc403d21fd0a3aed54bcfef23beb7f38"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Line-Blender-STL.zip",
+          "sha256": "e77da65077420ad90489111e967f1f372e6dc168315628aa2bc513a6a0f4bad9"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Line.jpg"
+    },
+    "Moon": {
+      "name": "Moon",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Moon-Furniture-Handles-3ds-Max.zip",
+          "sha256": "a15857ba59bcbea8393f33fd7f2fa49a39021bf91f9cf14230250043d6bb61d3"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Moon-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "6f70170ab6445c923ca8ca743754fd8fe1e07f044d2affde67f776aa330ab567"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Moon-Blender-STL.zip",
+          "sha256": "ae6f2cbc25bd2c74380ecb537b5f610e354047818e150e348a76cd03e166c072"
+        },
+        "step": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Moon-STEP.zip",
+          "sha256": "fba892a50c92a986740dd13b75cb3efa13e7b9219e56f2984fe1a5fa90796867"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Moon.jpg"
+    },
+    "Optimal": {
+      "name": "Optimal",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Optimal-Furniture-Handles-3ds-Max.zip",
+          "sha256": "c34c03e558a58b2f5a5f28372cb196372d83a5d328005bee3c08ea4e5091d423"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Optimal-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "448a297588a072420f7a5f35c114954039fdefeb79c740dd77efb8b1b5e54c4c"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Optimal-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "0e921a6cf09b8c6d9f238939fe0bd609e7507d61f27daa76202dbace644bca8d"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Optimal-Blender-STL.zip",
+          "sha256": "557ff4fb0f996b95a9a00b6a6ba00bb794f2a6f6edece68ec059ab40dfdc9968"
+        },
+        "step": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Optimal-STEP.zip",
+          "sha256": "335b1bf1c55d53269260462ee54f9567fed35c0ea18aaea0fedfa59d0004ff75"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Optimal.jpg"
+    },
+    "Profile": {
+      "name": "Profile",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Profile-Furniture-Handles-3ds-Max.zip",
+          "sha256": "92e79463c4e77a2597ce62d71d3d888f711ae88a3b59b79cc28cf5578a428e11"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Profile-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "3280f55b754ded508d68e699c7d964c4428731efcdfbd171d295811be4757569"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Profile-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "b264903e95b30cec094f0ce5cb1fd87dd3af8711f49dd84ac95654eeefaada55"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Profile-Blender-STL.zip",
+          "sha256": "737179cdb1d62c6da41f9ca63ee2d86b77b2e13681780904dda629fcdb890ab4"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Profile.jpg"
+    },
+    "Reed": {
+      "name": "Reed",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Reed-Furniture-Handles-3ds-Max.zip",
+          "sha256": "6a4f4aa79e87a14f20c804d35f8d43f1b1b750b3e942750f395c25bc9e6ea2c8"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Reed-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "f239d49d05868f3252212dae70cb300862e7b1bb1c8c033a1525d27d3b905188"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Reed-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "983707a2845b32b64d5c1e5ff1a3e22104bf8055d650be7c4aa7796bdbfab0f2"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Reed-Blender-STL.zip",
+          "sha256": "9daa312a6ef1c3e8299b3d26c4940279dbdb91f77d9811841905b2f49d9d9e42"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Reed.jpg"
+    },
+    "Refrined": {
+      "name": "Refrined",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Refrined-Furniture-Handles-3ds-Max.zip",
+          "sha256": "18f953f8805ff9462fbc02a448ee2bebc07e484acf14546356ca64d3882838d7"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Refrined-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "9250a57908f912292c3cb70bf62ae5000cc0ac269239523517a9a07cf464ce00"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Refrined-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "c56e3fd21effd81a91790991706a8505048908ea013b17cefa7a337774f1d496"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Refrined-Blender-STL.zip",
+          "sha256": "3847e9651ddb44906bbaeaa3ddbac2091421058947b0d4c371cd66f15797adaa"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Refrined.jpg"
+    },
+    "Rounded": {
+      "name": "Rounded",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Rounded-Furniture-Handles-3ds-Max.zip",
+          "sha256": "5b8442f890d25981cde0110890d3b9d3d074d2c2d410e2cb03243970ceaa0343"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Rounded-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "2d8863a6c4878fd62d65eb9026c96cfc87cf8e6b53edfda6a023a8440a8a8700"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Rounded-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "7c1cb90b9405ed68b6009ceb755cf813d39048ee5df75e1ae183dc2adc1dc34d"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Rounded-Blender-STL.zip",
+          "sha256": "c4180a1dbdfba599c4da526925bbd7f277596b915a768a48be38ac4028dccf44"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Rounded.jpg"
+    },
+    "S-Circle": {
+      "name": "S-Circle",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-S-Circle-Furniture-Handles-3ds-Max.zip",
+          "sha256": "98c7b061693f146e722b5f5ca2819fd1f62e0cb9bdfdb54814a57222164eebc4"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-S-Circle-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "9ab85ed6842f86d7395f13d9477376bf1d3cc9129a952bb8454d5ebc3b3f0f7b"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-S-Circle-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "912b29fc665f71801852500504651e1c1514b367938dfbc0f7175a13a32844fc"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-S-Circle-Blender-STL.zip",
+          "sha256": "095605957a49c973319a51674d55ad0a7fad0672a16ccd6f3ed8422d93e17e98"
+        },
+        "step": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-S-Circle-STEP.zip",
+          "sha256": "6ef69862f36b27b8aa839676df99d497a2e94cabda75f6e67263828baa12f470"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/S-Circle.jpg"
+    },
+    "Side": {
+      "name": "Side",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Side-Furniture-Handles-3ds-Max.zip",
+          "sha256": "f58d749450b9b0209761156befad781fbcf5e0fb5f98997a501e3e97338101ff"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Side-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "e6c30d37fadeb9d3917272ed86855f8dd75972b2b19a1d9bb7e23049c10003a5"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Side-Blender-STL.zip",
+          "sha256": "5baa567b5324213a398fc7683bcc13d4b6e2fc987753be4dc6f0a473e91510a1"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Side.jpg"
+    },
+    "SOHO": {
+      "name": "SOHO",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-SOHO-Furniture-Handles-3ds-Max.zip",
+          "sha256": "beb4a70ee59a48906182bf16a910173b70cbd60c0e9b7637658eeccf4c07ad6d"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-SOHO-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "77b04bf953da0347fba432bd33203ec5e72f167695c4eaa9c15521ccb86e7614"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-SOHO-Blender-STL.zip",
+          "sha256": "4d07c54963b21636bd342bf8c0fe0d0fcb2ef6b8f0745728bfe902a577474d79"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/SOHO.jpg"
+    },
+    "Stripes": {
+      "name": "Stripes",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Stripes-Furniture-Handles-3ds-Max.zip",
+          "sha256": "fa432945fa6716e4565dd931d163c0af12b4826ee3b05cb061ee02b5516d100a"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Stripes-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "ca8dbf98b572e3422e411153434f7e0e3c60f663ec87d20d8dd8709ec0aec6cf"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Stripes-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "d41f311854693b1fec27b7c92f73f8246c51885db07e3b2ef0a670ded3e3a5cc"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Stripes-Blender-STL.zip",
+          "sha256": "2768762426d5ef5cd7cea2b733c22e07fde271252b14ebb260f645f1e64475b6"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Stripes.jpg"
+    },
+    "Stripes Steel": {
+      "name": "Stripes Steel",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Stripes-Steel-Furniture-Handles-3ds-Max.zip",
+          "sha256": "24b70e9985a3ab622e6c68c0b4e0fadb6ae256f85cd11e809a4441157de03949"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Stripes-Steel-Blender-STL.zip",
+          "sha256": "574dee371edc2f1f41ae89f8f9e00738b2705400d53a8af4376953e0e3a6ae9e"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Stripes-Steel.jpg"
+    },
+    "Whip": {
+      "name": "Whip",
+      "downloads": {
+        "max": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Whip-Furniture-Handles-3ds-Max.zip",
+          "sha256": "a039c32516c60e5c6045a8741b55272b48f7d762d53768bf8987038797c725d3"
+        },
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Whip-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "d703afd6e35e364146e682d989d0c4c70948d35095959bff12c39a62d20a2fbc"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Whip-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "62f4d34d2e8a1869806d4d5b766fe35db9a1a6d3b352b3505a98df6fe90bc4c0"
+        },
+        "blender-stl": {
+          "url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Whip-Blender-STL.zip",
+          "sha256": "02c1a7ac06ea0311c212bbe1cace311edad3ac302331c854fc4a3b812569218c"
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Whip.jpg"
+    },
+    "Adelin": {
+      "name": "Adelin",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Adelin-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "65a856ad85fd75ce5fc6bd7639b8bc007059431cd061aba6125b8748fd579ab2"
+        }
+      }
+    },
+    "Antiq": {
+      "name": "Antiq",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Antiq-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "4e0c6c13394d35408c495016508a0c3a6a5e7fdae32e817578b4b351dbcf9086"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Antiq-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "ab5089732539e03bfd1920247e749ba1e0910986f010a6a580d2e6455f2abb82"
+        }
+      }
+    },
+    "Castle": {
+      "name": "Castle",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Castle-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "3b5e46ae0e5276a19c78802d66246ef4db5b34e317fb39fe102b436cf99f622e"
+        }
+      }
+    },
+    "Gas": {
+      "name": "Gas",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Gas-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "8bb2c88a3b4e109d1829f3f1bdf6a172e3b266d1f5a15ad2fb31633eec568355"
+        }
+      }
+    },
+    "Icon": {
+      "name": "Icon",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Icon-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "09f418320df00cda7a7b001a9c0f28b92e953da17146439a0819bb67aab1162d"
+        }
+      }
+    },
+    "Jolie": {
+      "name": "Jolie",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Jolie-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "5cbd20a52ec7c0ed893168b9b071bc70f70c14b8335be35bda96d73b6c6dff70"
+        }
+      }
+    },
+    "Knobs": {
+      "name": "Knobs",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Knobs-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "6ea8ab61273b8c6dca443805506392f6ab379e6b8598ee3ebcd3251b7c6e8b15"
+        },
+        "dwg_pdf": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-DWG-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Knobs-Furniture-Handles-DWG-PDF.zip",
+          "sha256": "a230603677bb1c36d7d04c269763a14c9acfc38b3f68c4c536bd07c96cc1db82"
+        }
+      }
+    },
+    "Wood": {
+      "name": "Wood",
+      "downloads": {
+        "f3d": {
+          "url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Wood-Furniture-Handles-BASIS-Mebelshchik.zip",
+          "sha256": "914e7406a13499423a11879e2811f9c791cd3b29cc8e8e4b4ed7a10b7170ca20"
+        }
+      }
+    }
+  },
+  "products": [
+    {
+      "sku": "Adel128Br",
+      "collection": "Adelin",
+      "title": "Ручка-рейлинг 128мм латунь - Adelin",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 128.0,
+      "length_mm": 184.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Adel160Br",
+      "collection": "Adelin",
+      "title": "Ручка-рейлинг 160мм латунь - Adelin",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 160.0,
+      "length_mm": 216.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Adel24Br",
+      "collection": "Adelin",
+      "title": "Ручка-рейлинг 224мм латунь - Adelin",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 224.0,
+      "length_mm": 280.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Adel25Br",
+      "collection": "Adelin",
+      "title": "Ручка-кнопка 25мм латунь - Adelin",
+      "kind": "Ручка-кнопка",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 25.0,
+      "width_mm": 25.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Adel28Br",
+      "collection": "Adelin",
+      "title": "Ручка-кнопка 28мм латунь - Adelin",
+      "kind": "Ручка-кнопка",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 28.0,
+      "width_mm": 28.0,
+      "height_mm": 44.0
+    },
+    {
+      "sku": "Adel96Br",
+      "collection": "Adelin",
+      "title": "Ручка-рейлинг 96мм латунь - Adelin",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 96.0,
+      "length_mm": 152.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Ant128B",
+      "collection": "Antiq",
+      "title": "Ручка скоба 128мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": 128.0,
+      "length_mm": 140.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant128S",
+      "collection": "Antiq",
+      "title": "Ручка скоба 128мм - Antiq Silver",
+      "kind": "Ручка скоба",
+      "color": "Серебро",
+      "centers_mm": 128.0,
+      "length_mm": 140.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant128x180Br",
+      "collection": "Antiq",
+      "title": "Ручка скоба 128мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": 128.0,
+      "length_mm": 180.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant160B",
+      "collection": "Antiq",
+      "title": "Ручка скоба 160мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": 160.0,
+      "length_mm": 173.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant160S",
+      "collection": "Antiq",
+      "title": "Ручка скоба 160мм - Antiq Silver",
+      "kind": "Ручка скоба",
+      "color": "Серебро",
+      "centers_mm": 160.0,
+      "length_mm": 174.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant160x212Br",
+      "collection": "Antiq",
+      "title": "Ручка скоба 160мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": 160.0,
+      "length_mm": 212.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant160x224Br",
+      "collection": "Antiq",
+      "title": "Ручка скоба 192мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": 192.0,
+      "length_mm": 224.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant31Br",
+      "collection": "Antiq",
+      "title": "Ручка кнопка 31мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": null,
+      "length_mm": 31.0,
+      "width_mm": 31.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Ant32B",
+      "collection": "Antiq",
+      "title": "Ручка кнопка 32мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": null,
+      "length_mm": 32.0,
+      "width_mm": 32.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant32S",
+      "collection": "Antiq",
+      "title": "Ручка кнопка 32мм - Antiq Silver",
+      "kind": "Ручка скоба",
+      "color": "Серебро",
+      "centers_mm": null,
+      "length_mm": 32.0,
+      "width_mm": 32.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant50Br-1",
+      "collection": "Antiq",
+      "title": "Ручка Т-образная 50мм - Antiq Bronze",
+      "kind": "Т-образная",
+      "color": "Бронза",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": 12.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant50Br-2",
+      "collection": "Antiq",
+      "title": "Ручка Т-образная 50мм - Antiq Bronze",
+      "kind": "Т-образная",
+      "color": "Бронза",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": 12.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant76Br",
+      "collection": "Antiq",
+      "title": "Накладная ручка-ракушка 76мм - Antiq Bronze",
+      "kind": "Ручка ракушка",
+      "color": "Бронза",
+      "centers_mm": 76.0,
+      "length_mm": 96.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant96B",
+      "collection": "Antiq",
+      "title": "Ручка скоба 96мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": 96.0,
+      "length_mm": 108.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant96S",
+      "collection": "Antiq",
+      "title": "Ручка скоба 96мм - Antiq Silver",
+      "kind": "Ручка скоба",
+      "color": "Серебро",
+      "centers_mm": 96.0,
+      "length_mm": 108.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Ant96x148Br",
+      "collection": "Antiq",
+      "title": "Ручка скоба 96мм - Antiq Bronze",
+      "kind": "Ручка скоба",
+      "color": "Бронза",
+      "centers_mm": 96.0,
+      "length_mm": 148.0,
+      "width_mm": 16.0,
+      "height_mm": 32.0
+    },
+    {
+      "sku": "Bas30Bl",
+      "collection": "Baseline",
+      "title": "Ручка-кнопка - Baseline Black",
+      "kind": "Ручка-кнопка",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 20.0,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Bas49Bl",
+      "collection": "Baseline",
+      "title": "Крючок настенный - Baseline",
+      "kind": null,
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Bas50Bl",
+      "collection": "Baseline",
+      "title": "Ручка-кнопка Т-образная 50мм - Baseline Black",
+      "kind": "Т-образная",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Bas50Gl",
+      "collection": "Baseline",
+      "title": "Ручка-кнопка Т-образная 50мм - Baseline Gold",
+      "kind": "Т-образная",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Bas64Bl",
+      "collection": "Baseline",
+      "title": "Ручка-рейлинг 64мм - Baseline Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": 64.0,
+      "length_mm": 100.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Baseline25Bl",
+      "collection": "Baseline",
+      "title": "Ручка-кнопка 25мм - Baseline Черная",
+      "kind": "Ручка-кнопка",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 25.0,
+      "width_mm": 25.0,
+      "height_mm": 25.0
+    },
+    {
+      "sku": "Baseline25Gl",
+      "collection": "Baseline",
+      "title": "Ручка-кнопка 25мм - Baseline Золото",
+      "kind": "Ручка-кнопка",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 25.0,
+      "width_mm": 25.0,
+      "height_mm": 25.0
+    },
+    {
+      "sku": "Bou38Gl",
+      "collection": "Boule",
+      "title": "Ручка-кнопка 38мм - Boule Gold",
+      "kind": "Ручка-кнопка",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 38.0,
+      "width_mm": 38.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Bou38Gr",
+      "collection": "Boule",
+      "title": "Ручка-кнопка 38мм - Boule Graphite",
+      "kind": "Ручка-кнопка",
+      "color": "Графит",
+      "centers_mm": null,
+      "length_mm": 38.0,
+      "width_mm": 38.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Cas24Ch-V5",
+      "collection": "Classic",
+      "title": "Ручка-кнопка 24мм - Classic Castle",
+      "kind": "Ручка-кнопка",
+      "color": "Хром",
+      "centers_mm": null,
+      "length_mm": 24.0,
+      "width_mm": 24.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Cas28Ch-V3",
+      "collection": "Classic",
+      "title": "Ручка-кнопка 28мм - Classic Castle",
+      "kind": "Ручка-кнопка",
+      "color": "Хром",
+      "centers_mm": null,
+      "length_mm": 28.0,
+      "width_mm": 28.0,
+      "height_mm": 25.0
+    },
+    {
+      "sku": "Cas28Ch-V4",
+      "collection": "Classic",
+      "title": "Ручка-кнопка 28мм - Classic Castle",
+      "kind": "Ручка-кнопка",
+      "color": "Хром",
+      "centers_mm": null,
+      "length_mm": 28.0,
+      "width_mm": 28.0,
+      "height_mm": 37.0
+    },
+    {
+      "sku": "Cas30Ch-V2",
+      "collection": "Classic",
+      "title": "Ручка-кнопка 30мм - Classic Castle",
+      "kind": "Ручка-кнопка",
+      "color": "Хром",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 30.0,
+      "height_mm": 26.0
+    },
+    {
+      "sku": "Cas33Ch-V6",
+      "collection": "Classic",
+      "title": "Ручка-кнопка 33мм - Classic Castle",
+      "kind": "Ручка-кнопка",
+      "color": "Хром",
+      "centers_mm": null,
+      "length_mm": 33.0,
+      "width_mm": 33.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Classic128Br",
+      "collection": "Classic",
+      "title": "Ручка-рейлинг 128мм латунь - Classic Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 128.0,
+      "length_mm": 204.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Classic128Ch",
+      "collection": "Classic",
+      "title": "Ручка-рейлинг 128мм хром - Classic Chrome",
+      "kind": "Ручка рейлинг",
+      "color": "Хром",
+      "centers_mm": 128.0,
+      "length_mm": 204.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Classic160Br",
+      "collection": "Classic",
+      "title": "Ручка-рейлинг 160мм латунь - Classic Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 160.0,
+      "length_mm": 240.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Classic224Br",
+      "collection": "Classic",
+      "title": "Ручка-рейлинг 224мм латунь - Classic Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 224.0,
+      "length_mm": 300.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Classic224Ch",
+      "collection": "Classic",
+      "title": "Ручка-рейлинг 224мм хром - Classic Chrome",
+      "kind": "Ручка рейлинг",
+      "color": "Хром",
+      "centers_mm": 224.0,
+      "length_mm": 300.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Classic28Br",
+      "collection": "Classic",
+      "title": "Ручка-кнопка 28мм латунь - Classic Brass",
+      "kind": "Ручка-кнопка",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 28.0,
+      "width_mm": 28.0,
+      "height_mm": 28.0
+    },
+    {
+      "sku": "Classic28Ch",
+      "collection": "Classic",
+      "title": "Ручка-кнопка 28мм хром - Classic Chrome",
+      "kind": "Ручка-кнопка",
+      "color": "Хром",
+      "centers_mm": null,
+      "length_mm": 28.0,
+      "width_mm": 28.0,
+      "height_mm": 28.0
+    },
+    {
+      "sku": "Classic96Br",
+      "collection": "Classic",
+      "title": "Ручка-рейлинг 96мм латунь - Classic Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 96.0,
+      "length_mm": 170.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Classic96Ch",
+      "collection": "Classic",
+      "title": "Ручка-рейлинг 96мм хром - Classic Chrome",
+      "kind": "Ручка рейлинг",
+      "color": "Хром",
+      "centers_mm": 96.0,
+      "length_mm": 170.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Gas115Br",
+      "collection": "Gas",
+      "title": "Ручка-профиль 116мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 96.0,
+      "length_mm": 116.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Gas147Br",
+      "collection": "Gas",
+      "title": "Ручка-профиль 148мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 128.0,
+      "length_mm": 148.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Gas180Br",
+      "collection": "Gas",
+      "title": "Ручка-профиль 180мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 160.0,
+      "length_mm": 180.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Gas213Br",
+      "collection": "Gas",
+      "title": "Ручка-профиль 212мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 192.0,
+      "length_mm": 212.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Gas31Br",
+      "collection": "Gas",
+      "title": "Ручка-кнопка 31мм - Gas",
+      "kind": "Ручка-кнопка",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 31.0,
+      "width_mm": 31.0,
+      "height_mm": 29.0
+    },
+    {
+      "sku": "Gas40Br",
+      "collection": "Gas",
+      "title": "Ручка-профиль 60мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 32.0,
+      "length_mm": 60.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Gas40Gl",
+      "collection": "Gas",
+      "title": "Ручка-профиль 60мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 32.0,
+      "length_mm": 60.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Gas96Br",
+      "collection": "Gas",
+      "title": "Ручка-профиль 120мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 96.0,
+      "length_mm": 120.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Gas96Gl",
+      "collection": "Gas",
+      "title": "Ручка-профиль 118мм - Gas",
+      "kind": "Ручка-профиль",
+      "color": "Латунь",
+      "centers_mm": 96.0,
+      "length_mm": 118.0,
+      "width_mm": 1.0,
+      "height_mm": 24.0
+    },
+    {
+      "sku": "Icon1000Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 1000мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 1000.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon1000Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 1000мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 1000.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon140Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 140мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 140.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon140Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 140мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 140.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon180Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 180мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 180.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon180Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 180мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 180.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon265Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 265мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 265.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon265Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 265мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 265.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon360Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 360мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 360.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon360Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 360мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 360.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon40Bl",
+      "collection": "Icon",
+      "title": "Крючок настенный 60мм - Icon Black",
+      "kind": null,
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 18.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Icon40Gl",
+      "collection": "Icon",
+      "title": "Крючок настенный 60мм - Icon Brass",
+      "kind": null,
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 18.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Icon460Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 460мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 460.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon460Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 460мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 460.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon520Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 520мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 520.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon520Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 520мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 520.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon560Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 560мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 560.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon560Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 560мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 560.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon60Bl",
+      "collection": "Icon",
+      "title": "Ручка Т-образная 60мм - Icon Black",
+      "kind": "Т-образная",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon60Gl",
+      "collection": "Icon",
+      "title": "Ручка Т-образная 60мм - Icon Brass",
+      "kind": "Т-образная",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon700Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 700мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 700.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon700Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 700мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 700.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon800Bl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 800мм - Icon Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 800.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Icon800Gl",
+      "collection": "Icon",
+      "title": "Ручка-рейлинг 800мм - Icon Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 800.0,
+      "width_mm": 18.0,
+      "height_mm": 43.0
+    },
+    {
+      "sku": "Jolie51Bl",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Black (малое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Черный",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Jolie51Gl",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Gold (малое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Золото",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Jolie51Gr",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Graphite (малое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Графит",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Jolie51Si",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Silver (малое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Серебро",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Jolie79Bl",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Black (большое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Черный",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Jolie79Gl",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Gold (большое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Золото",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Jolie79Gr",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Graphite (большое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Графит",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Jolie79Si",
+      "collection": "Jolie",
+      "title": "Мебельная ручка - Jolie Silver (большое кольцо)",
+      "kind": "Ручка-кольцо",
+      "color": "Серебро",
+      "centers_mm": 32.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Knob30Bl",
+      "collection": "Knobs",
+      "title": "Ручка кнопка 30мм - Knobs Black",
+      "kind": "Ручка-кнопка",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 28.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Knob30Brz",
+      "collection": "Knobs",
+      "title": "Ручка кнопка 30мм - Knobs Bronze",
+      "kind": "Ручка-кнопка",
+      "color": "Бронза",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 28.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Knob30Ch",
+      "collection": "Knobs",
+      "title": "Ручка кнопка 30мм - Knobs Chrome",
+      "kind": "Ручка-кнопка",
+      "color": "Хром",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 28.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Knob30Ni",
+      "collection": "Knobs",
+      "title": "Ручка кнопка 30мм - Knobs Nickel",
+      "kind": "Ручка-кнопка",
+      "color": "Никель",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 28.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Line128Br",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 128мм - Line Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 128.0,
+      "length_mm": 168.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line128Gl",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 128мм - Line Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 128.0,
+      "length_mm": 168.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line128Ni",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 128мм - Line Nickel",
+      "kind": "Ручка рейлинг",
+      "color": "Никель",
+      "centers_mm": 128.0,
+      "length_mm": 168.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line160Br",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 160мм - Line Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 160.0,
+      "length_mm": 200.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line160Gl",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 160мм - Line Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 160.0,
+      "length_mm": 200.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line160Ni",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 160мм - Line Nickel",
+      "kind": "Ручка рейлинг",
+      "color": "Никель",
+      "centers_mm": 160.0,
+      "length_mm": 200.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line224Br",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 224мм - Line Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 224.0,
+      "length_mm": 264.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line224Gl",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 224мм - Line Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 224.0,
+      "length_mm": 264.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line224Ni",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 224мм - Line Nickel",
+      "kind": "Ручка рейлинг",
+      "color": "Никель",
+      "centers_mm": 224.0,
+      "length_mm": 264.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line28Br",
+      "collection": "Line",
+      "title": "Ручка кнопка 28мм - Line Brass",
+      "kind": "Ручка-кнопка",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": 28.0
+    },
+    {
+      "sku": "Line28Gl",
+      "collection": "Line",
+      "title": "Ручка кнопка 28мм - Line Gold",
+      "kind": "Ручка-кнопка",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": 28.0
+    },
+    {
+      "sku": "Line28Ni",
+      "collection": "Line",
+      "title": "Ручка кнопка 28мм - Line Nickel",
+      "kind": "Ручка-кнопка",
+      "color": "Никель",
+      "centers_mm": null,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": 28.0
+    },
+    {
+      "sku": "Line320Br",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 320мм - Line Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 320.0,
+      "length_mm": 360.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line320Gl",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 320мм - Line Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 320.0,
+      "length_mm": 360.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line320Ni",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 320мм - Line Nickel",
+      "kind": "Ручка рейлинг",
+      "color": "Никель",
+      "centers_mm": 320.0,
+      "length_mm": 360.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line50Br",
+      "collection": "Line",
+      "title": "Ручка Т-образная 50мм - Line Brass",
+      "kind": "Т-образная",
+      "color": "Латунь",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line50Gl",
+      "collection": "Line",
+      "title": "Ручка Т-образная 50мм - Line Gold",
+      "kind": "Т-образная",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line50Ni",
+      "collection": "Line",
+      "title": "Ручка Т-образная 50мм - Line Nickel",
+      "kind": "Т-образная",
+      "color": "Никель",
+      "centers_mm": null,
+      "length_mm": 50.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line96Br",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 96мм - Line Brass",
+      "kind": "Ручка рейлинг",
+      "color": "Латунь",
+      "centers_mm": 96.0,
+      "length_mm": 136.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line96Gl",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 96мм - Line Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 96.0,
+      "length_mm": 136.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Line96Ni",
+      "collection": "Line",
+      "title": "Ручка-рейлинг 96мм - Line Nickel",
+      "kind": "Ручка рейлинг",
+      "color": "Никель",
+      "centers_mm": 96.0,
+      "length_mm": 136.0,
+      "width_mm": 12.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Opti1000Bl",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 1000мм - Optimal Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 512.0,
+      "length_mm": 1000.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti1000Bl-2",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 1000мм - Optimal Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 512.0,
+      "length_mm": 1000.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti1000Glbr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 1000мм - Optimal Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 512.0,
+      "length_mm": 1000.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti1000Glbr-2",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 1000мм - Optimal Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 512.0,
+      "length_mm": 1000.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti128Bl",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 128мм - Optimal Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 128.0,
+      "length_mm": 148.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti128Glbr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 128мм - Optimal Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 128.0,
+      "length_mm": 148.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti128Gr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 128мм - Optimal Graphite",
+      "kind": "Накладная",
+      "color": "Графит",
+      "centers_mm": 128.0,
+      "length_mm": 148.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti128PGL",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 128мм - Optimal Dark Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 128.0,
+      "length_mm": 148.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti192Bl",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 192мм - Optimal Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 192.0,
+      "length_mm": 212.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti192Glbr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 192мм - Optimal Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 192.0,
+      "length_mm": 212.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti192Gr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 192мм - Optimal Graphite",
+      "kind": "Накладная",
+      "color": "Графит",
+      "centers_mm": 192.0,
+      "length_mm": 212.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti192PGL",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 192мм - Optimal Dark Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 192.0,
+      "length_mm": 212.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti224Bl",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 498мм - Optimal Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 224.0,
+      "length_mm": 498.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti224Glbr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 498мм - Optimal Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 224.0,
+      "length_mm": 498.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti224Gr",
+      "collection": "Optimal",
+      "title": "Ручка накладная 498мм - Optimal Graphite",
+      "kind": "Накладная",
+      "color": "Графит",
+      "centers_mm": 224.0,
+      "length_mm": 498.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti224PGL",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 498мм - Optimal Dark Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 224.0,
+      "length_mm": 498.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti288Bl",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 598мм - Optimal Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 288.0,
+      "length_mm": 598.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti288Glbr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 598мм - Optimal Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 288.0,
+      "length_mm": 598.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti288Gr",
+      "collection": "Optimal",
+      "title": "Ручка накладная 598мм - Optimal Graphite",
+      "kind": "Накладная",
+      "color": "Графит",
+      "centers_mm": 288.0,
+      "length_mm": 598.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti288PGL",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 598мм - Optimal Dark Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 288.0,
+      "length_mm": 598.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti320Bl",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 320мм - Optimal Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 320.0,
+      "length_mm": 339.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti320Glbr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 320мм - Optimal Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 320.0,
+      "length_mm": 338.0,
+      "width_mm": 11.0,
+      "height_mm": 18.0
+    },
+    {
+      "sku": "Opti320Gr",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 320мм - Optimal Graphite",
+      "kind": "Накладная",
+      "color": "Графит",
+      "centers_mm": 320.0,
+      "length_mm": 339.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Opti320PGL",
+      "collection": "Optimal",
+      "title": "Ручка-профиль 320мм - Optimal Dark Gold",
+      "kind": "Накладная",
+      "color": "Золото",
+      "centers_mm": 320.0,
+      "length_mm": 339.0,
+      "width_mm": 10.0,
+      "height_mm": 16.0
+    },
+    {
+      "sku": "Prof1000Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1000мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 960.0,
+      "length_mm": 1000.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1000Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1000мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 960.0,
+      "length_mm": 1000.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1000Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1000мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 960.0,
+      "length_mm": 1000.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1200Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1200мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 1200.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1200Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1200мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": null,
+      "length_mm": 1200.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof120Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 120мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 96.0,
+      "length_mm": 120.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof120Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 120мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 96.0,
+      "length_mm": 120.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof120Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 120мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 96.0,
+      "length_mm": 120.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1500Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1500мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 1500.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1500Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1500мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 1500.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1500Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1500мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": null,
+      "length_mm": 1500.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof150Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 150мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 128.0,
+      "length_mm": 150.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof150Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 150мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 128.0,
+      "length_mm": 150.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof150Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 150мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 128.0,
+      "length_mm": 150.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1800Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1800мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 1800.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1800Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1800мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 1800.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof1800Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1800мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": null,
+      "length_mm": 1800.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof2000Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 2000мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 2000.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof2000Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 2000мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 2000.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof2000Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 2000мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": null,
+      "length_mm": 2000.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof200Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 200мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 160.0,
+      "length_mm": 200.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof200Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 200мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 160.0,
+      "length_mm": 200.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof200Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 200мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 160.0,
+      "length_mm": 200.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof300Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 300мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 256.0,
+      "length_mm": 300.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof300Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 300мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 256.0,
+      "length_mm": 300.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof300Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 300мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 256.0,
+      "length_mm": 300.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof400Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 400мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 352.0,
+      "length_mm": 400.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof400Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 400мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 352.0,
+      "length_mm": 400.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof400Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 400мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 352.0,
+      "length_mm": 400.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof500Br",
+      "collection": "Profile",
+      "title": "Ручка-профиль 500мм - Profile Bronze",
+      "kind": "Ручка-профиль",
+      "color": "Бронза",
+      "centers_mm": 416.0,
+      "length_mm": 500.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof500Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 500мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 416.0,
+      "length_mm": 500.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof500Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 500мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 416.0,
+      "length_mm": 500.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof600Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 600мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 512.0,
+      "length_mm": 600.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof600Chr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 600мм - Profile Chrome",
+      "kind": "Ручка-профиль",
+      "color": "Хром",
+      "centers_mm": 512.0,
+      "length_mm": 600.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof600Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 600мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 512.0,
+      "length_mm": 600.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof600Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 600мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 512.0,
+      "length_mm": 600.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof800Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 800мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 760.0,
+      "length_mm": 800.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof800Chr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 800мм - Profile Chrome",
+      "kind": "Ручка-профиль",
+      "color": "Хром",
+      "centers_mm": 672.0,
+      "length_mm": 800.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof800Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 800мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 672.0,
+      "length_mm": 800.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof800Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль 800мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 672.0,
+      "length_mm": 800.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof80Br",
+      "collection": "Profile",
+      "title": "Ручка-профиль 80мм - Profile Bronze",
+      "kind": "Ручка-профиль",
+      "color": "Бронза",
+      "centers_mm": 64.0,
+      "length_mm": 80.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof80Gl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 80мм - Profile Gold",
+      "kind": "Ручка-профиль",
+      "color": "Золото",
+      "centers_mm": 64.0,
+      "length_mm": 80.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Prof80Gr",
+      "collection": "Profile",
+      "title": "Ручка-профиль80мм - Profile Graphite",
+      "kind": "Ручка-профиль",
+      "color": "Графит",
+      "centers_mm": 64.0,
+      "length_mm": 80.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Profile1200Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 1200мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 1200.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Profile500Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 500мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 416.0,
+      "length_mm": 500.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Profile80Bl",
+      "collection": "Profile",
+      "title": "Ручка-профиль 80мм - Profile Black",
+      "kind": "Ручка-профиль",
+      "color": "Черный",
+      "centers_mm": 64.0,
+      "length_mm": 80.0,
+      "width_mm": 1.0,
+      "height_mm": 40.0
+    },
+    {
+      "sku": "Ref26Cu",
+      "collection": "Refrined",
+      "title": "Ручка-кнопка 26мм - Refrined Медь",
+      "kind": "Ручка-кнопка",
+      "color": "Медь",
+      "centers_mm": null,
+      "length_mm": 26.0,
+      "width_mm": 26.0,
+      "height_mm": 26.0
+    },
+    {
+      "sku": "Ref26Gr",
+      "collection": "Refrined",
+      "title": "Ручка-кнопка 26мм - Refrined Графит",
+      "kind": "Ручка-кнопка",
+      "color": "Графит",
+      "centers_mm": null,
+      "length_mm": 26.0,
+      "width_mm": 26.0,
+      "height_mm": 26.0
+    },
+    {
+      "sku": "Ref320Cu",
+      "collection": "Refrined",
+      "title": "Ручка-скоба 320мм - Refrined Медь",
+      "kind": "Ручка скоба",
+      "color": "Медь",
+      "centers_mm": 320.0,
+      "length_mm": 333.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Ref320Gr",
+      "collection": "Refrined",
+      "title": "Ручка-скоба 320мм - Refrined Графит",
+      "kind": "Ручка скоба",
+      "color": "Графит",
+      "centers_mm": 320.0,
+      "length_mm": 333.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Ref96Cu",
+      "collection": "Refrined",
+      "title": "Ручка-скоба 96мм - Refrined Медь",
+      "kind": "Ручка скоба",
+      "color": "Медь",
+      "centers_mm": 96.0,
+      "length_mm": 109.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Ref96Gr",
+      "collection": "Refrined",
+      "title": "Ручка-скоба 96мм - Refrined Графит",
+      "kind": "Ручка скоба",
+      "color": "Графит",
+      "centers_mm": 96.0,
+      "length_mm": 109.0,
+      "width_mm": 13.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Side1000-BL",
+      "collection": "Side",
+      "title": "Ручка Side - скоба",
+      "kind": "Ручка скоба",
+      "color": "Черный",
+      "centers_mm": 960.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Side1000Bl",
+      "collection": "Side",
+      "title": "Ручка скоба 1000мм - Side Черная",
+      "kind": "Ручка скоба",
+      "color": "Черный",
+      "centers_mm": 320.0,
+      "length_mm": 1000.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Side1000mmBl",
+      "collection": "Side",
+      "title": "Ручка скоба 1000мм - Side Черная",
+      "kind": "Ручка скоба",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 1000.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Side1000mmGl",
+      "collection": "Side",
+      "title": "Ручка скоба 1000мм - Side Золото",
+      "kind": "Ручка скоба",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 1000.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Side160Bl",
+      "collection": "Side",
+      "title": "Ручка скоба 160мм - Side Черная",
+      "kind": "Ручка скоба",
+      "color": "Черный",
+      "centers_mm": 160.0,
+      "length_mm": 176.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Side192-BL",
+      "collection": "Side",
+      "title": "Ручка Side - скоба",
+      "kind": "Ручка скоба",
+      "color": "Черный",
+      "centers_mm": 192.0,
+      "length_mm": null,
+      "width_mm": null,
+      "height_mm": null
+    },
+    {
+      "sku": "Side192Bl",
+      "collection": "Side",
+      "title": "Ручка скоба 192мм - Side Черная",
+      "kind": "Ручка скоба",
+      "color": "Черный",
+      "centers_mm": 192.0,
+      "length_mm": 213.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Side192Gl",
+      "collection": "Side",
+      "title": "Ручка скоба 192мм - Side Золото",
+      "kind": "Ручка скоба",
+      "color": "Золото",
+      "centers_mm": 192.0,
+      "length_mm": 213.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Side600Gl",
+      "collection": "Side",
+      "title": "Ручка скоба 600мм - Side Золото",
+      "kind": "Ручка скоба",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 600.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Side600mmBl",
+      "collection": "Side",
+      "title": "Ручка скоба 600мм - Side Черная",
+      "kind": "Ручка скоба",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 600.0,
+      "width_mm": 12.0,
+      "height_mm": 27.0
+    },
+    {
+      "sku": "Soho128Bl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 128мм - Soho Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": 128.0,
+      "length_mm": 160.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho128Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 128мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 128.0,
+      "length_mm": 160.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho128Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 128мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 128.0,
+      "length_mm": 160.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho160Bl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 160мм - Soho Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": 160.0,
+      "length_mm": 192.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho160Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 160мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 160.0,
+      "length_mm": 192.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho160Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 160мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 160.0,
+      "length_mm": 192.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho192Bl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 192мм - Soho Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": 192.0,
+      "length_mm": 228.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho192Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 192мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 192.0,
+      "length_mm": 224.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho192Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 192мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 192.0,
+      "length_mm": 224.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho224Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 224мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 224.0,
+      "length_mm": 256.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho224Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 224мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 224.0,
+      "length_mm": 256.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho256Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 256мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 256.0,
+      "length_mm": 288.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho256Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 256мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 256.0,
+      "length_mm": 288.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho30Bl",
+      "collection": "SOHO",
+      "title": "Ручка кнопка 30мм - Soho Black",
+      "kind": "Ручка-кнопка",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 30.0,
+      "height_mm": 25.0
+    },
+    {
+      "sku": "Soho30Brz",
+      "collection": "SOHO",
+      "title": "Ручка кнопка 30мм - Soho Bronze",
+      "kind": "Ручка-кнопка",
+      "color": "Бронза",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 30.0,
+      "height_mm": 25.0
+    },
+    {
+      "sku": "Soho30Gl",
+      "collection": "SOHO",
+      "title": "Ручка кнопка 30мм - Soho Gold",
+      "kind": "Ручка-кнопка",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 30.0,
+      "width_mm": 30.0,
+      "height_mm": 25.0
+    },
+    {
+      "sku": "Soho320Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 320мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 320.0,
+      "length_mm": 352.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho320Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 320мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 320.0,
+      "length_mm": 352.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho35Bl",
+      "collection": "SOHO",
+      "title": "Ручка кнопка 35мм - Soho Black",
+      "kind": "Ручка-кнопка",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 35.0,
+      "width_mm": 35.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Soho35Brz",
+      "collection": "SOHO",
+      "title": "Ручка кнопка 35мм - Soho Bronze",
+      "kind": "Ручка-кнопка",
+      "color": "Бронза",
+      "centers_mm": null,
+      "length_mm": 35.0,
+      "width_mm": 35.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Soho35Gl",
+      "collection": "SOHO",
+      "title": "Ручка кнопка 35мм - Soho Gold",
+      "kind": "Ручка-кнопка",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 35.0,
+      "width_mm": 35.0,
+      "height_mm": 33.0
+    },
+    {
+      "sku": "Soho512Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 512мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 512.0,
+      "length_mm": 544.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho512Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 512мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 512.0,
+      "length_mm": 544.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho96Bl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 96мм - Soho Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": 96.0,
+      "length_mm": 128.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho96Brz",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 96мм - Soho Bronze",
+      "kind": "Ручка рейлинг",
+      "color": "Бронза",
+      "centers_mm": 96.0,
+      "length_mm": 128.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Soho96Gl",
+      "collection": "SOHO",
+      "title": "Ручка-рейлинг 96мм - Soho Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 96.0,
+      "length_mm": 128.0,
+      "width_mm": 12.0,
+      "height_mm": 34.0
+    },
+    {
+      "sku": "Str160Bl",
+      "collection": "Stripes",
+      "title": "Ручка-рейлинг 160мм - Stripes Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": 160.0,
+      "length_mm": 196.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Str160Gl",
+      "collection": "Stripes",
+      "title": "Ручка-рейлинг 160мм - Stripes Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 160.0,
+      "length_mm": 196.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Str55Bl",
+      "collection": "Stripes",
+      "title": "Ручка-кнопка Т-образная 55мм - Stripes Black",
+      "kind": "Т-образная",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 55.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Str55Gl",
+      "collection": "Stripes",
+      "title": "Ручка-кнопка Т-образная 55мм - Stripes Gold",
+      "kind": "Т-образная",
+      "color": "Золото",
+      "centers_mm": null,
+      "length_mm": 55.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Str55Si",
+      "collection": "Stripes",
+      "title": "Ручка-кнопка Т-образная 55мм - Stripes Silver",
+      "kind": "Ручка рейлинг",
+      "color": "Серебро",
+      "centers_mm": null,
+      "length_mm": 55.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Str55St",
+      "collection": "Stripes Steel",
+      "title": "Ручка-кнопка Т-образная 55мм - Stripes Steel",
+      "kind": "Т-образная",
+      "color": "Вороненая сталь",
+      "centers_mm": null,
+      "length_mm": 55.0,
+      "width_mm": 12.0,
+      "height_mm": 31.0
+    },
+    {
+      "sku": "Str96Bl",
+      "collection": "Stripes",
+      "title": "Ручка-рейлинг 96мм - Stripes Black",
+      "kind": "Ручка рейлинг",
+      "color": "Черный",
+      "centers_mm": 96.0,
+      "length_mm": 128.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Str96Gl",
+      "collection": "Stripes",
+      "title": "Ручка-рейлинг 96мм - Stripes Gold",
+      "kind": "Ручка рейлинг",
+      "color": "Золото",
+      "centers_mm": 96.0,
+      "length_mm": 128.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Str96Si",
+      "collection": "Stripes",
+      "title": "Ручка-рейлинг 96мм - Stripes Silver",
+      "kind": "Ручка рейлинг",
+      "color": "Серебро",
+      "centers_mm": 96.0,
+      "length_mm": 128.0,
+      "width_mm": 14.0,
+      "height_mm": 35.0
+    },
+    {
+      "sku": "Whip128Bl",
+      "collection": "Whip",
+      "title": "Кожаная ручка 128мм - Whip Black",
+      "kind": "Накладная",
+      "color": "Черный",
+      "centers_mm": 128.0,
+      "length_mm": 164.0,
+      "width_mm": 27.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Whip128Bw",
+      "collection": "Whip",
+      "title": "Кожаная ручка 128мм - Whip Brown",
+      "kind": "Капля",
+      "color": "Коричневый",
+      "centers_mm": 128.0,
+      "length_mm": 164.0,
+      "width_mm": 27.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Whip128Dbw",
+      "collection": "Whip",
+      "title": "Кожаная ручка 128мм - Whip Dark Brown",
+      "kind": "Накладная",
+      "color": "Коричневый",
+      "centers_mm": 128.0,
+      "length_mm": 164.0,
+      "width_mm": 27.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Whip60Bl",
+      "collection": "Whip",
+      "title": "Кожаная ручка-капля 60мм - Whip Black",
+      "kind": "Капля",
+      "color": "Черный",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 27.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Whip60Bw",
+      "collection": "Whip",
+      "title": "Кожаная ручка-капля 60мм - Whip Brown",
+      "kind": "Капля",
+      "color": "Коричневый",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 27.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Whip60Dbw",
+      "collection": "Whip",
+      "title": "Кожаная ручка-капля 60мм - Whip Dark Brown",
+      "kind": "Капля",
+      "color": "Коричневый",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 27.0,
+      "height_mm": 20.0
+    },
+    {
+      "sku": "Wood224Darkb",
+      "collection": "Wood",
+      "title": "Ручка-рейлинг 224мм - Wood Dark Brown",
+      "kind": "Ручка рейлинг",
+      "color": "Коричневый",
+      "centers_mm": 224.0,
+      "length_mm": 285.0,
+      "width_mm": 14.0,
+      "height_mm": 38.0
+    },
+    {
+      "sku": "Wood60DarkB",
+      "collection": "Wood",
+      "title": "Ручка-кнопка Т-образная 60мм - Wood Dark Brown",
+      "kind": "Т-образная",
+      "color": "Коричневый",
+      "centers_mm": null,
+      "length_mm": 60.0,
+      "width_mm": 12.0,
+      "height_mm": 38.0
+    }
+  ]
+}
