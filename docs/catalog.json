@@ -1,0 +1,312 @@
+{
+  "brand": "YOHANDLE",
+  "title": "Free 3ds Max Furniture Handles & Cabinet Pulls | YOHANDLE",
+  "description": "Download free 3ds Max furniture handles, cabinet pulls and knobs from YOHANDLE. 20 collections with MAX scenes for interior visualization, plus selected OBJ and FBX files.",
+  "format": "3ds-Max",
+  "collections": [
+    {
+      "collection": "Barrel",
+      "title": "YOHANDLE Barrel — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Barrel-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "Barrel_OBJ.mtl",
+        "Barrel_OBJ.obj",
+        "brushed_metal.jpg",
+        "whip_brush_radial.jpg",
+        "Barrel_2015.max",
+        "Barrel_2018.max"
+      ],
+      "sha256": "4988eb3bbfe70a622158f21afc4042b1b8723ff1111d3770bf73db0db4fae072",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Barrel-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Baseline",
+      "title": "YOHANDLE Baseline — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Baseline-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "baseline_obj.mtl",
+        "baseline_obj.obj",
+        "baseline_corona_2015.max",
+        "baseline_corona_2018.max"
+      ],
+      "sha256": "3194a39a0b0b13e7e96eb7cd0ce4519166299bd2bc0d33c7f8810dd5e18785ec",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Baseline-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Boule",
+      "title": "YOHANDLE Boule — Furniture Handles for 3ds Max",
+      "formats": "FBX · MAX",
+      "archive": "assets/YOHANDLE-Boule-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "boule_fbx.FBX",
+        "boule_corona_2015.max",
+        "boule_corona_2018.max"
+      ],
+      "sha256": "40025f32f7f5496a7fdd3a7fda451bcbee007a118308a0c4e4cbb6fa1834d7f6",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Boule-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Classic",
+      "title": "YOHANDLE Classic — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Classic-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "classic_2015.max",
+        "classic_2018.max",
+        "classic_obj.mtl",
+        "classic_obj.obj",
+        "brushed_metal.jpg"
+      ],
+      "sha256": "666aa9f0e9e1a27557e4ba9c6dda7828e2d0abcc8070a176939a288d65ca92aa",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Classic-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Comfort",
+      "title": "YOHANDLE Comfort — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Comfort-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "comfort_obj.obj",
+        "COMFORT_CORONA_2015.max",
+        "COMFORT_CORONA_2018.max",
+        "comfort_obj.mtl"
+      ],
+      "sha256": "5578c2ea38116120e06bb2b3f321f2d7815e90af23a336c11acef163dd9ccaba",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Comfort-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Glass&Gold",
+      "title": "YOHANDLE Glass&Gold — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Glass-and-Gold-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "GlassGold_Corona_2018.max",
+        "GlassGold_OBJ.mtl",
+        "GlassGold_OBJ.obj",
+        "brushed_metal.jpg",
+        "GlassGold_Corona_2015.max"
+      ],
+      "sha256": "93b13bd65e136c7a6fd3f621e1a2c45a6372b1d17155eaa3c882b281b027086f",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Glass-and-Gold-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Gold Bar",
+      "title": "YOHANDLE Gold Bar — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Gold-Bar-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "gold_bar_2015.max",
+        "gold_bar_2018.max",
+        "gold_bar_obj.mtl",
+        "gold_bar_obj.obj",
+        "brushed_metal.jpg"
+      ],
+      "sha256": "7374d904764bb0046abc047fe00341c935d96baaf7c883460c5806323ade3040",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Gold-Bar-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Line",
+      "title": "YOHANDLE Line — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Line-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "brushed_metal.jpg",
+        "line_2015.max",
+        "line_2018.max",
+        "line_obj.mtl",
+        "line_obj.obj"
+      ],
+      "sha256": "cdbbcfd45c925b44a842c0969bed42b14f67139bdad27579c39a156d4aeb04b4",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Line-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Moon",
+      "title": "YOHANDLE Moon — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Moon-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "Moon_OBJ.mtl",
+        "Moon_OBJ.obj",
+        "brushed_metal.jpg",
+        "Metal_Hammered_002_4K_normal.jpg",
+        "Moon_2015.max",
+        "Moon_2018.max"
+      ],
+      "sha256": "a15857ba59bcbea8393f33fd7f2fa49a39021bf91f9cf14230250043d6bb61d3",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Moon-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Optimal",
+      "title": "YOHANDLE Optimal — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Optimal-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "optimal_obj.obj",
+        "brushed_metal.jpg",
+        "optimal_corona_2015.max",
+        "optimal_corona_2018.max",
+        "optimal_obj.mtl"
+      ],
+      "sha256": "c34c03e558a58b2f5a5f28372cb196372d83a5d328005bee3c08ea4e5091d423",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Optimal-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Profile",
+      "title": "YOHANDLE Profile — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Profile-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "profile_obj.mtl",
+        "profile_obj.obj",
+        "brushed_metal.jpg",
+        "profile_corona_2015.max",
+        "profile_corona_2018.max"
+      ],
+      "sha256": "92e79463c4e77a2597ce62d71d3d888f711ae88a3b59b79cc28cf5578a428e11",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Profile-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Reed",
+      "title": "YOHANDLE Reed — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Reed-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "yohandle_flakes.jpg",
+        "brushed_metal.jpg",
+        "reed_corona_2015.max",
+        "reed_corona_2018.max",
+        "reed_obj.mtl",
+        "reed_obj.obj"
+      ],
+      "sha256": "6a4f4aa79e87a14f20c804d35f8d43f1b1b750b3e942750f395c25bc9e6ea2c8",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Reed-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Refrined",
+      "title": "YOHANDLE Refrined — Furniture Handles for 3ds Max",
+      "formats": "FBX · MAX · OBJ",
+      "archive": "assets/YOHANDLE-Refrined-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "refrined_corona_2015.max",
+        "refrined_corona_2018.max",
+        "refrined_fbx.FBX",
+        "refrined_obj.mtl",
+        "refrined_obj.obj"
+      ],
+      "sha256": "18f953f8805ff9462fbc02a448ee2bebc07e484acf14546356ca64d3882838d7",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Refrined-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Rounded",
+      "title": "YOHANDLE Rounded — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Rounded-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "rounded_obj.mtl",
+        "rounded_obj.obj",
+        "brushed_metal.jpg",
+        "rounded_corona_2015.max",
+        "rounded_corona_2018.max"
+      ],
+      "sha256": "5b8442f890d25981cde0110890d3b9d3d074d2c2d410e2cb03243970ceaa0343",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Rounded-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "S-Circle",
+      "title": "YOHANDLE S-Circle — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-S-Circle-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "sCircle_OBJ.mtl",
+        "sCircle_OBJ.obj",
+        "brushed_metal.jpg",
+        "sCircle_corona_2015.max",
+        "sCircle_corona_2018.max"
+      ],
+      "sha256": "98c7b061693f146e722b5f5ca2819fd1f62e0cb9bdfdb54814a57222164eebc4",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-S-Circle-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Side",
+      "title": "YOHANDLE Side — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Side-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "brushed_metal.jpg",
+        "side_2.max",
+        "side_obj.mtl",
+        "side_obj.obj"
+      ],
+      "sha256": "f58d749450b9b0209761156befad781fbcf5e0fb5f98997a501e3e97338101ff",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Side-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "SOHO",
+      "title": "YOHANDLE SOHO — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-SOHO-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "soho_obj.obj",
+        "brushed_metal.jpg",
+        "soho_corona_2015.max",
+        "soho_corona_2018.max",
+        "soho_obj.mtl"
+      ],
+      "sha256": "beb4a70ee59a48906182bf16a910173b70cbd60c0e9b7637658eeccf4c07ad6d",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-SOHO-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Stripes",
+      "title": "YOHANDLE Stripes — Furniture Handles for 3ds Max",
+      "formats": "FBX · MAX · OBJ",
+      "archive": "assets/YOHANDLE-Stripes-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "stripes_obj.mtl",
+        "stripes_obj.obj",
+        "brushed_metal.jpg",
+        "stripes_corona_2015.max",
+        "stripes_corona_2018.max",
+        "stripes_fbx.FBX"
+      ],
+      "sha256": "fa432945fa6716e4565dd931d163c0af12b4826ee3b05cb061ee02b5516d100a",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Stripes-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Stripes Steel",
+      "title": "YOHANDLE Stripes Steel — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Stripes-Steel-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "stripes_steel_corona_2015.max",
+        "stripes_steel_corona_2018.max",
+        "stripes_steel_obj.mtl",
+        "stripes_steel_obj.obj",
+        "brushed_metal.jpg"
+      ],
+      "sha256": "24b70e9985a3ab622e6c68c0b4e0fadb6ae256f85cd11e809a4441157de03949",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Stripes-Steel-Furniture-Handles-3ds-Max.zip"
+    },
+    {
+      "collection": "Whip",
+      "title": "YOHANDLE Whip — Furniture Handles for 3ds Max",
+      "formats": "MAX · OBJ",
+      "archive": "assets/YOHANDLE-Whip-Furniture-Handles-3ds-Max.zip",
+      "files": [
+        "whip_brush_radial.jpg",
+        "whip_corona_2015.max",
+        "whip_corona_2018.max",
+        "whip_obj.mtl",
+        "whip_obj.obj",
+        "leather_whip_2k.jpg",
+        "leather_whip_backside.jpg"
+      ],
+      "sha256": "a039c32516c60e5c6045a8741b55272b48f7d762d53768bf8987038797c725d3",
+      "download_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Whip-Furniture-Handles-3ds-Max.zip"
+    }
+  ],
+  "shared_resources": null,
+  "license": "YOHANDLE 3D Content License 1.0",
+  "license_url": "https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/blob/main/LICENSE.md"
+}
